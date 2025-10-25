@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "@/*": ["*"],
+      "@products/*": ["app/features/products/components/*"]
+    }
+  },
+  "include": ["src"]
+}
+
